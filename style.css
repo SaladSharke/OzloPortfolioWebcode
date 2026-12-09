@@ -2,6 +2,11 @@
     
 }*/
 
+/* MAIN */
+.h1 {
+    font-size: 20px;
+}
+
 
 /* navi */
 .navbar {
@@ -85,16 +90,16 @@
 .project-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    max-width: 900px;
+    gap: 50px;
+    max-width: 1800px;
     margin: auto;
 }
 
 .project-box {
     background-color: darkred;
     color: white;
-    padding: 40px;
-    min-height: 150px;
+    padding: 80px;
+    min-height: 840px;
     text-decoration: none;
     border-radius: 5px;
     transition: 0.2s;
